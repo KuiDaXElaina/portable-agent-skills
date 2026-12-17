@@ -1,0 +1,3 @@
+interface:
+  display_name: "Windows 工具鏈診斷"
+  short_description: "追查 Windows 編碼、命令列參數及資料轉換引起的問題"
